@@ -3,25 +3,25 @@
  "kennzeichnung": "Papierdepot mit simulierten Ausführungen – kein Echtgeld-Ergebnis.",
  "titel": "TradeVHB Papierdepot",
  "stand": {
-  "handelstag": "2026-12-01",
-  "handelstag_text": "Di 01.12.2026",
-  "datenstand_text": "Mi 02.12.2026 08:21 MEZ",
-  "datenstand_utc": "2026-12-02T07:21:36Z",
-  "erzeugt_utc": "2026-12-02T08:08:13Z"
+  "handelstag": "2026-12-02",
+  "handelstag_text": "Mi 02.12.2026",
+  "datenstand_text": "Do 03.12.2026 08:26 MEZ",
+  "datenstand_utc": "2026-12-03T07:26:02Z",
+  "erzeugt_utc": "2026-12-03T08:07:23Z"
  },
  "start": {
   "tag": "2026-11-11",
   "kapital": 100000.0
  },
  "kennzahlen": {
-  "depotwert": 98881.0,
-  "seit_start_abs": -1119.0,
-  "seit_start_prozent": -1.12,
+  "depotwert": 99359.15,
+  "seit_start_abs": -640.85,
+  "seit_start_prozent": -0.64,
   "cash": 51834.57,
-  "investiert": 47046.43,
+  "investiert": 47524.58,
   "anzahl_positionen": 10,
-  "cash_anteil": 52.42,
-  "investiert_anteil": 47.58
+  "cash_anteil": 52.17,
+  "investiert_anteil": 47.83
  },
  "kurve": [
   {
@@ -93,6 +93,11 @@
    "tag": "2026-12-01",
    "wert": 98881.0,
    "cash": 51834.57
+  },
+  {
+   "tag": "2026-12-02",
+   "wert": 99359.15,
+   "cash": 51834.57
   }
  ],
  "zeitraeume": [
@@ -100,41 +105,41 @@
    "id": "start",
    "label": "Seit Start",
    "von": "2026-11-11",
-   "bis": "2026-12-01",
+   "bis": "2026-12-02",
    "basis_wert": 100000.0,
-   "wert": 98881.0,
-   "abs": -1119.0,
-   "prozent": -1.12
+   "wert": 99359.15,
+   "abs": -640.85,
+   "prozent": -0.64
   },
   {
    "id": "tag",
    "label": "Letzter Handelstag",
-   "von": "2026-11-30",
-   "bis": "2026-12-01",
-   "basis_wert": 99575.16,
-   "wert": 98881.0,
-   "abs": -694.16,
-   "prozent": -0.7
+   "von": "2026-12-01",
+   "bis": "2026-12-02",
+   "basis_wert": 98881.0,
+   "wert": 99359.15,
+   "abs": 478.15,
+   "prozent": 0.48
   },
   {
    "id": "fuenf",
    "label": "Letzte 5 Handelstage",
-   "von": "2026-11-23",
-   "bis": "2026-12-01",
-   "basis_wert": 98498.16,
-   "wert": 98881.0,
-   "abs": 382.84,
-   "prozent": 0.39
+   "von": "2026-11-24",
+   "bis": "2026-12-02",
+   "basis_wert": 99489.19,
+   "wert": 99359.15,
+   "abs": -130.04,
+   "prozent": -0.13
   },
   {
    "id": "woche",
    "label": "Aktuelle Woche",
    "von": "2026-11-27",
-   "bis": "2026-12-01",
+   "bis": "2026-12-02",
    "basis_wert": 99926.21,
-   "wert": 98881.0,
-   "abs": -1045.21,
-   "prozent": -1.05
+   "wert": 99359.15,
+   "abs": -567.06,
+   "prozent": -0.57
   }
  ],
  "positionen": [
@@ -143,71 +148,35 @@
    "kuerzel": "BDX",
    "branche": "Verarbeitendes Gewerbe",
    "stueck": 23,
-   "kurs": 213.43,
-   "wert": 4908.89,
-   "anteil": 4.96,
-   "entwicklung": -1.88,
-   "entwicklung_abs": -93.9,
-   "gehalten": 11
-  },
-  {
-   "name": "Fastenal Company",
-   "kuerzel": "FAST",
-   "branche": "Einzelhandel",
-   "stueck": 91,
-   "kurs": 53.49,
-   "wert": 4867.59,
-   "anteil": 4.92,
-   "entwicklung": -1.8,
-   "entwicklung_abs": -89.25,
-   "gehalten": 8
+   "kurs": 215.85,
+   "wert": 4964.55,
+   "anteil": 5.0,
+   "entwicklung": -0.76,
+   "entwicklung_abs": -38.24,
+   "gehalten": 12
   },
   {
    "name": "Procter & Gamble Company",
    "kuerzel": "PG",
    "branche": "Verarbeitendes Gewerbe",
    "stueck": 28,
-   "kurs": 172.02,
-   "wert": 4816.56,
-   "anteil": 4.87,
-   "entwicklung": 0.99,
-   "entwicklung_abs": 47.29,
-   "gehalten": 8
-  },
-  {
-   "name": "The Coca-Cola Company",
-   "kuerzel": "KO",
-   "branche": "Verarbeitendes Gewerbe",
-   "stueck": 50,
-   "kurs": 93.98,
-   "wert": 4699.0,
-   "anteil": 4.75,
-   "entwicklung": -4.99,
-   "entwicklung_abs": -246.92,
+   "kurs": 174.32,
+   "wert": 4880.96,
+   "anteil": 4.91,
+   "entwicklung": 2.34,
+   "entwicklung_abs": 111.69,
    "gehalten": 9
   },
   {
-   "name": "Republic Services Inc",
-   "kuerzel": "RSG",
-   "branche": "Verkehr, Kommunikation & Versorger",
-   "stueck": 19,
-   "kurs": 247.19,
-   "wert": 4696.61,
-   "anteil": 4.75,
-   "entwicklung": -3.52,
-   "entwicklung_abs": -171.24,
-   "gehalten": 10
-  },
-  {
-   "name": "Automatic Data Processing Inc",
-   "kuerzel": "ADP",
-   "branche": "Dienstleistungen",
-   "stueck": 15,
-   "kurs": 312.42,
-   "wert": 4686.3,
-   "anteil": 4.74,
-   "entwicklung": 0.65,
-   "entwicklung_abs": 30.25,
+   "name": "Fastenal Company",
+   "kuerzel": "FAST",
+   "branche": "Einzelhandel",
+   "stueck": 91,
+   "kurs": 53.26,
+   "wert": 4846.66,
+   "anteil": 4.88,
+   "entwicklung": -2.22,
+   "entwicklung_abs": -110.18,
    "gehalten": 9
   },
   {
@@ -215,53 +184,89 @@
    "kuerzel": "V",
    "branche": "Dienstleistungen",
    "stueck": 11,
-   "kurs": 424.97,
-   "wert": 4674.67,
-   "anteil": 4.73,
-   "entwicklung": -1.15,
-   "entwicklung_abs": -54.21,
-   "gehalten": 12
+   "kurs": 433.11,
+   "wert": 4764.21,
+   "anteil": 4.79,
+   "entwicklung": 0.75,
+   "entwicklung_abs": 35.33,
+   "gehalten": 13
+  },
+  {
+   "name": "Automatic Data Processing Inc",
+   "kuerzel": "ADP",
+   "branche": "Dienstleistungen",
+   "stueck": 15,
+   "kurs": 317.16,
+   "wert": 4757.4,
+   "anteil": 4.79,
+   "entwicklung": 2.18,
+   "entwicklung_abs": 101.35,
+   "gehalten": 10
+  },
+  {
+   "name": "The Coca-Cola Company",
+   "kuerzel": "KO",
+   "branche": "Verarbeitendes Gewerbe",
+   "stueck": 50,
+   "kurs": 94.58,
+   "wert": 4729.0,
+   "anteil": 4.76,
+   "entwicklung": -4.39,
+   "entwicklung_abs": -216.92,
+   "gehalten": 10
+  },
+  {
+   "name": "Republic Services Inc",
+   "kuerzel": "RSG",
+   "branche": "Verkehr, Kommunikation & Versorger",
+   "stueck": 19,
+   "kurs": 248.78,
+   "wert": 4726.82,
+   "anteil": 4.76,
+   "entwicklung": -2.9,
+   "entwicklung_abs": -141.03,
+   "gehalten": 11
   },
   {
    "name": "Mastercard Inc",
    "kuerzel": "MA",
    "branche": "Dienstleistungen",
    "stueck": 7,
-   "kurs": 661.42,
-   "wert": 4629.94,
-   "anteil": 4.68,
-   "entwicklung": -0.97,
-   "entwicklung_abs": -45.14,
-   "gehalten": 10
+   "kurs": 672.19,
+   "wert": 4705.33,
+   "anteil": 4.74,
+   "entwicklung": 0.65,
+   "entwicklung_abs": 30.25,
+   "gehalten": 11
   },
   {
    "name": "AbbVie Inc",
    "kuerzel": "ABBV",
    "branche": "Verarbeitendes Gewerbe",
    "stueck": 16,
-   "kurs": 284.83,
-   "wert": 4557.28,
+   "kurs": 286.2,
+   "wert": 4579.2,
    "anteil": 4.61,
-   "entwicklung": -4.96,
-   "entwicklung_abs": -237.75,
-   "gehalten": 12
+   "entwicklung": -4.5,
+   "entwicklung_abs": -215.83,
+   "gehalten": 13
   },
   {
    "name": "Cardinal Health Inc",
    "kuerzel": "CAH",
    "branche": "Großhandel",
    "stueck": 17,
-   "kurs": 265.27,
-   "wert": 4509.59,
-   "anteil": 4.56,
-   "entwicklung": -5.41,
-   "entwicklung_abs": -258.13,
-   "gehalten": 11
+   "kurs": 268.85,
+   "wert": 4570.45,
+   "anteil": 4.6,
+   "entwicklung": -4.14,
+   "entwicklung_abs": -197.27,
+   "gehalten": 12
   }
  ],
  "cash": {
   "wert": 51834.57,
-  "anteil": 52.42
+  "anteil": 52.17
  },
  "trades": [
   {
@@ -367,7 +372,7 @@
  ],
  "offene_orders": [],
  "entscheidung": {
-  "tag": "2026-12-01",
+  "tag": "2026-12-02",
   "text": "An diesem Tag war keine KI-Entscheidung nötig; es wurde nach festem Regelwerk entschieden.",
   "ergebnis": "Nichts tun"
  },
