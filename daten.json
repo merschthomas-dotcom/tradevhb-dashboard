@@ -3,25 +3,25 @@
  "kennzeichnung": "Papierdepot mit simulierten Ausführungen – kein Echtgeld-Ergebnis.",
  "titel": "TradeVHB Papierdepot",
  "stand": {
-  "handelstag": "2026-12-09",
-  "handelstag_text": "Mi 09.12.2026",
-  "datenstand_text": "Do 10.12.2026 07:46 MEZ",
-  "datenstand_utc": "2026-12-10T06:46:30Z",
-  "erzeugt_utc": "2026-12-10T08:08:02Z"
+  "handelstag": "2026-12-10",
+  "handelstag_text": "Do 10.12.2026",
+  "datenstand_text": "Fr 11.12.2026 07:53 MEZ",
+  "datenstand_utc": "2026-12-11T06:53:09Z",
+  "erzeugt_utc": "2026-12-11T08:07:51Z"
  },
  "start": {
   "tag": "2026-11-11",
   "kapital": 100000.0
  },
  "kennzahlen": {
-  "depotwert": 99662.36,
-  "seit_start_abs": -337.64,
-  "seit_start_prozent": -0.34,
+  "depotwert": 98935.16,
+  "seit_start_abs": -1064.84,
+  "seit_start_prozent": -1.06,
   "cash": 51834.57,
-  "investiert": 47827.79,
+  "investiert": 47100.59,
   "anzahl_positionen": 10,
-  "cash_anteil": 52.01,
-  "investiert_anteil": 47.99
+  "cash_anteil": 52.39,
+  "investiert_anteil": 47.61
  },
  "kurve": [
   {
@@ -123,6 +123,11 @@
    "tag": "2026-12-09",
    "wert": 99662.36,
    "cash": 51834.57
+  },
+  {
+   "tag": "2026-12-10",
+   "wert": 98935.16,
+   "cash": 51834.57
   }
  ],
  "zeitraeume": [
@@ -130,41 +135,41 @@
    "id": "start",
    "label": "Seit Start",
    "von": "2026-11-11",
-   "bis": "2026-12-09",
+   "bis": "2026-12-10",
    "basis_wert": 100000.0,
-   "wert": 99662.36,
-   "abs": -337.64,
-   "prozent": -0.34
+   "wert": 98935.16,
+   "abs": -1064.84,
+   "prozent": -1.06
   },
   {
    "id": "tag",
    "label": "Letzter Handelstag",
-   "von": "2026-12-08",
-   "bis": "2026-12-09",
-   "basis_wert": 99756.44,
-   "wert": 99662.36,
-   "abs": -94.08,
-   "prozent": -0.09
+   "von": "2026-12-09",
+   "bis": "2026-12-10",
+   "basis_wert": 99662.36,
+   "wert": 98935.16,
+   "abs": -727.2,
+   "prozent": -0.73
   },
   {
    "id": "fuenf",
    "label": "Letzte 5 Handelstage",
-   "von": "2026-12-02",
-   "bis": "2026-12-09",
-   "basis_wert": 99359.15,
-   "wert": 99662.36,
-   "abs": 303.21,
-   "prozent": 0.31
+   "von": "2026-12-03",
+   "bis": "2026-12-10",
+   "basis_wert": 99263.44,
+   "wert": 98935.16,
+   "abs": -328.28,
+   "prozent": -0.33
   },
   {
    "id": "woche",
    "label": "Aktuelle Woche",
    "von": "2026-12-04",
-   "bis": "2026-12-09",
+   "bis": "2026-12-10",
    "basis_wert": 99710.94,
-   "wert": 99662.36,
-   "abs": -48.58,
-   "prozent": -0.05
+   "wert": 98935.16,
+   "abs": -775.78,
+   "prozent": -0.78
   }
  ],
  "positionen": [
@@ -173,59 +178,11 @@
    "kuerzel": "PG",
    "branche": "Verarbeitendes Gewerbe",
    "stueck": 28,
-   "kurs": 176.53,
-   "wert": 4942.84,
-   "anteil": 4.96,
-   "entwicklung": 3.64,
-   "entwicklung_abs": 173.57,
-   "gehalten": 14
-  },
-  {
-   "name": "Becton Dickinson and Company",
-   "kuerzel": "BDX",
-   "branche": "Verarbeitendes Gewerbe",
-   "stueck": 23,
-   "kurs": 211.51,
-   "wert": 4864.73,
-   "anteil": 4.88,
-   "entwicklung": -2.76,
-   "entwicklung_abs": -138.06,
-   "gehalten": 17
-  },
-  {
-   "name": "Fastenal Company",
-   "kuerzel": "FAST",
-   "branche": "Einzelhandel",
-   "stueck": 91,
-   "kurs": 53.44,
-   "wert": 4863.04,
-   "anteil": 4.88,
-   "entwicklung": -1.89,
-   "entwicklung_abs": -93.8,
-   "gehalten": 14
-  },
-  {
-   "name": "Visa Inc. Class A",
-   "kuerzel": "V",
-   "branche": "Dienstleistungen",
-   "stueck": 11,
-   "kurs": 439.72,
-   "wert": 4836.92,
-   "anteil": 4.85,
-   "entwicklung": 2.28,
-   "entwicklung_abs": 108.04,
-   "gehalten": 18
-  },
-  {
-   "name": "Automatic Data Processing Inc",
-   "kuerzel": "ADP",
-   "branche": "Dienstleistungen",
-   "stueck": 15,
-   "kurs": 321.89,
-   "wert": 4828.35,
-   "anteil": 4.84,
-   "entwicklung": 3.7,
-   "entwicklung_abs": 172.3,
+   "kurs": 173.73,
+   "wert": 4864.44,
+   "anteil": 4.92,
+   "entwicklung": 2.0,
+   "entwicklung_abs": 95.17,
    "gehalten": 15
   },
   {
@@ -233,65 +190,113 @@
    "kuerzel": "KO",
    "branche": "Verarbeitendes Gewerbe",
    "stueck": 50,
-   "kurs": 96.08,
-   "wert": 4804.0,
-   "anteil": 4.82,
-   "entwicklung": -2.87,
-   "entwicklung_abs": -141.92,
-   "gehalten": 15
-  },
-  {
-   "name": "Republic Services Inc",
-   "kuerzel": "RSG",
-   "branche": "Verkehr, Kommunikation & Versorger",
-   "stueck": 19,
-   "kurs": 249.45,
-   "wert": 4739.55,
-   "anteil": 4.76,
-   "entwicklung": -2.64,
-   "entwicklung_abs": -128.3,
+   "kurs": 95.18,
+   "wert": 4759.0,
+   "anteil": 4.81,
+   "entwicklung": -3.78,
+   "entwicklung_abs": -186.92,
    "gehalten": 16
   },
   {
-   "name": "Mastercard Inc",
-   "kuerzel": "MA",
+   "name": "Automatic Data Processing Inc",
+   "kuerzel": "ADP",
    "branche": "Dienstleistungen",
-   "stueck": 7,
-   "kurs": 676.7,
-   "wert": 4736.9,
-   "anteil": 4.75,
-   "entwicklung": 1.32,
-   "entwicklung_abs": 61.82,
+   "stueck": 15,
+   "kurs": 316.38,
+   "wert": 4745.7,
+   "anteil": 4.8,
+   "entwicklung": 1.93,
+   "entwicklung_abs": 89.65,
    "gehalten": 16
+  },
+  {
+   "name": "Visa Inc. Class A",
+   "kuerzel": "V",
+   "branche": "Dienstleistungen",
+   "stueck": 11,
+   "kurs": 430.51,
+   "wert": 4735.61,
+   "anteil": 4.79,
+   "entwicklung": 0.14,
+   "entwicklung_abs": 6.73,
+   "gehalten": 19
+  },
+  {
+   "name": "Becton Dickinson and Company",
+   "kuerzel": "BDX",
+   "branche": "Verarbeitendes Gewerbe",
+   "stueck": 23,
+   "kurs": 205.3,
+   "wert": 4721.9,
+   "anteil": 4.77,
+   "entwicklung": -5.61,
+   "entwicklung_abs": -280.89,
+   "gehalten": 18
+  },
+  {
+   "name": "Fastenal Company",
+   "kuerzel": "FAST",
+   "branche": "Einzelhandel",
+   "stueck": 91,
+   "kurs": 51.69,
+   "wert": 4703.79,
+   "anteil": 4.75,
+   "entwicklung": -5.11,
+   "entwicklung_abs": -253.05,
+   "gehalten": 15
   },
   {
    "name": "AbbVie Inc",
    "kuerzel": "ABBV",
    "branche": "Verarbeitendes Gewerbe",
    "stueck": 16,
-   "kurs": 291.54,
-   "wert": 4664.64,
-   "anteil": 4.68,
-   "entwicklung": -2.72,
-   "entwicklung_abs": -130.39,
-   "gehalten": 18
+   "kurs": 293.04,
+   "wert": 4688.64,
+   "anteil": 4.74,
+   "entwicklung": -2.22,
+   "entwicklung_abs": -106.39,
+   "gehalten": 19
+  },
+  {
+   "name": "Republic Services Inc",
+   "kuerzel": "RSG",
+   "branche": "Verkehr, Kommunikation & Versorger",
+   "stueck": 19,
+   "kurs": 246.58,
+   "wert": 4685.02,
+   "anteil": 4.74,
+   "entwicklung": -3.76,
+   "entwicklung_abs": -182.83,
+   "gehalten": 17
+  },
+  {
+   "name": "Mastercard Inc",
+   "kuerzel": "MA",
+   "branche": "Dienstleistungen",
+   "stueck": 7,
+   "kurs": 663.34,
+   "wert": 4643.38,
+   "anteil": 4.69,
+   "entwicklung": -0.68,
+   "entwicklung_abs": -31.7,
+   "gehalten": 17
   },
   {
    "name": "Cardinal Health Inc",
    "kuerzel": "CAH",
    "branche": "Großhandel",
    "stueck": 17,
-   "kurs": 267.46,
-   "wert": 4546.82,
-   "anteil": 4.56,
-   "entwicklung": -4.63,
-   "entwicklung_abs": -220.9,
-   "gehalten": 17
+   "kurs": 267.83,
+   "wert": 4553.11,
+   "anteil": 4.6,
+   "entwicklung": -4.5,
+   "entwicklung_abs": -214.61,
+   "gehalten": 18
   }
  ],
  "cash": {
   "wert": 51834.57,
-  "anteil": 52.01
+  "anteil": 52.39
  },
  "trades": [
   {
@@ -397,7 +402,7 @@
  ],
  "offene_orders": [],
  "entscheidung": {
-  "tag": "2026-12-09",
+  "tag": "2026-12-10",
   "text": "An diesem Tag war keine KI-Entscheidung nötig; es wurde nach festem Regelwerk entschieden.",
   "ergebnis": "Nichts tun"
  },
